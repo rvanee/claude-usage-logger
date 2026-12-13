@@ -29,7 +29,7 @@ All fields are automatically flattened into `claude_usage.csv`, while the full u
 Clone the repository to a local folder (using a OneDrive or Google Drive synced folder automatically backs up your CSV to the cloud):
 
 ```powershell
-git clone [https://github.com/](https://github.com/)rvanee/claude-usage-logger.git
+git clone https://github.com/rvanee/claude-usage-logger.git
 cd claude-usage-logger
 ```
 
@@ -43,8 +43,8 @@ Leave this terminal running in the background while you use Claude. Press Ctrl+C
 ### Step 2: Install the Unpacked Browser Extension
 * Open Chrome or Edge **and verify you are logged in at https://claude.ai**.
 * Open a new tab and navigate to:
-    - Chrome: chrome://extensions
-    - Edge: edge://extensions
+    - Chrome: [chrome://extensions](chrome://extensions)
+    - Edge: [edge://extensions](edge://extensions)
 
 * Enable Developer mode using the toggle switch in the top-right corner (Chrome) or left sidebar (Edge).
 * Click Load unpacked.
