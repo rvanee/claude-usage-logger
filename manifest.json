@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Claude Usage Logger",
+  "version": "1.1.0",
+  "description": "Polls Claude usage limits and logs them to localhost CSV.",
+  "permissions": ["alarms", "cookies"],
+  "host_permissions": [
+    "https://claude.ai/*",
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
